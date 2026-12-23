@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DK Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <h2 class="logo">DK Perfumes</h2>
+        <ul class="nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Collections</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="home" id="home">
+        <h1>Welcome to DK Perfumes</h1>
+        <p>Visit our shop ,Feel the Fragrance</p>
+    <img src="./Luxury Perfume Collection Banner.png" class="hero-banner">
+</div>
+    <div class="offers">
+        <div data-aos="zoom-in-down">
+            <h1>Special Offers</h1>
+            <h2>Flat 30% OFF</h2>
+            <p>Enjoy amazing discounts on our premium perfume collections!</p>
+            <a href="#services">Explore Now</a>
+        </div>
+    </div>
+    <div class="products" id="services">
+        <h1>Our Perfume Collections</h1>
+            <div class="card">
+                <div class="card1" data-aos="zoom-in-right">
+                    <img src="https://m.media-amazon.com/images/I/71lnZy4uZuL._AC_UF1000,1000_QL80_.jpg">
+                    <h2>Luxury Perfumes</h2>
+                    <p>Premium fragrances for a luxurious experience.</p>
+                    <div class="buy-button">
+                        <button onclick="buyNow()">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card2" data-aos="zoom-in-left">
+                    <img src="https://beardo.in/cdn/shop/files/Beardo_Godfather__Perfume_Thumbnail_web.webp?quality=80&v=1776097673&width=1076">
+                    <h2>Men's Perfumes</h2>
+                    <p>Bold and refreshing fragrances for men.</p>
+                    <div class="buy-button">
+                        <button onclick="buyNow()">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card3" data-aos="zoom-in-up">
+                    <img src="https://images.meesho.com/images/products/76161715/yds6w_512.jpg">
+                    <h2>Women's Perfumes</h2>
+                    <p>Elegant and beautiful scents for women.</p>
+                    <div class="buy-button">
+                        <button onclick="buyNow()">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card4" data-aos="zoom-in-down">
+                    <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=600">
+                    <h2>Floral Perfumes</h2>
+                    <p>Fresh floral fragrances for everyday use.</p>
+                    <div class="buy-button">
+                        <button onclick="buyNow()">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card5" data-aos="zoom-out-up">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPT1y2-D50E4q-bFLTnvwXekJdixuPluBhQD14u-S5Qg&s=10">
+                    <h2>Classic Perfumes</h2>
+                    <p>Timeless fragrances for every occasion.</p>
+                    <div class="buy-button">
+                        <button onclick="buyNow()">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card6" data-aos="zoom-out-down">
+                    <img src="https://images.meesho.com/images/products/361445202/xdgjo_512.webp?width=512">
+                    <h2>Gift Perfume Sets</h2>
+                    <p>Special fragrance gift sets for your loved ones.</p>
+                    <div class="buy-button">
+                        <button onclick="buyNow()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <div class="about" id="about" >
+        <div class="about-img" data-aos="zoom-out-down">
+            <img src="./Luxury Perfume Collection Banner.png" alt="About DK Perfumes">
+        </div>
+        <div class="about-content">
+            <h1>About Us</h1>
+            <div data-aos="fade-down-left">
+            <p>Welcome to DK Perfumes. We bring you premium and beautiful fragrances for every occasion.</p>
+            <p>We offer luxury perfumes, men's fragrances, women's perfumes, floral scents and gift sets.</p>
+            <p>Our goal is to provide the best quality, long-lasting fragrances and affordable prices to make every customer feel special.</p>
+                </div>
+        </div>
+    </div>
+    <div class="contact" id="contact">
+        <h1>Contact Us</h1>
+        <div class="contact-box">
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Enter your name">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+                <label>Phone Number</label>
+                <input type="text" placeholder="Enter your phone number">
+                <label>Message</label>
+                <textarea placeholder="Enter your message"></textarea>
+                <div class="button-container">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="review">
+        <h2>Customer Reviews</h2>
+        <div class="review-container">
+            <div class="review-box">
+                <h3>Priya</h3>
+                <p>******</p>
+                <p>Beautiful fragrance and excellent quality!</p>
+            </div>
+            <div class="review-box">
+                <h3>Arun</h3>
+                <p>*****</p>
+                <p>Long-lasting perfume with amazing smell!</p>
+            </div>
+            <div class="review-box">
+                <h3>Meena</h3>
+                <p>******</p>
+                <p>Excellent collection and lovely fragrances!</p>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-left">
+            <h2>DK Perfumes</h2>
+            <p>Every Fragrance Tells a Story.</p>
+        </div>
+        <div class="footer-links">
+            <h2>Quick Links</h2>
+            <a href="#home">Home</a>
+            <a href="#services">Collections</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-right">
+            <h3>Contact Us</h3>
+            <p>Mobile: 8643861100</p>
+            <p>Email: dkperfumes@gmail.com</p>
+        </div>
+        <p class="copyright">@2026 DK Perfumes. All Rights Reserved.</p>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        function buyNow() {
+            alert("Thank you for choosing DK Perfumes!");
+        }
+    </script>
+</body>
+</html>
