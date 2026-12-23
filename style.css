@@ -259,11 +259,12 @@ html, body {
     color: blue;
 }
 .footer-links {
-    width: 30%;
+    width: 15%;
     display: flex;
     flex-direction: column;
     gap: 10px;
     color: black;
+    
 }
 .footer-links a {
     color: blue;
